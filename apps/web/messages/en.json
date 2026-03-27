@@ -1,0 +1,40 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong.",
+    "retry": "Try again",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "confirm": "Confirm"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "videos": "Videos",
+    "collections": "Collections",
+    "analytics": "Analytics",
+    "settings": "Settings",
+    "docs": "Docs"
+  },
+  "auth": {
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "signUp": "Create account",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "errors": {
+    "NOT_FOUND": "Resource not found.",
+    "UNAUTHORIZED": "You must be signed in.",
+    "FORBIDDEN": "You don't have permission to do that.",
+    "VALIDATION_ERROR": "Please check your input.",
+    "RATE_LIMITED": "Too many requests. Please wait a moment.",
+    "INTERNAL_ERROR": "An unexpected error occurred.",
+    "ENCODING_FAILED": "Video encoding failed.",
+    "CONFLICT": "This resource already exists.",
+    "BAD_REQUEST": "Invalid request."
+  }
+}
